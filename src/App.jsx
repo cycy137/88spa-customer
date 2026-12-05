@@ -40,7 +40,16 @@ export default function App() {
   const handleAppointmentSubmit = async (appointmentPayload) => {
     try {
       await createAppointment(appointmentPayload);
-      alert(`\u{1F389} Appointment submitted successfully for ${appointmentPayload.customerName}!`);
+      // Google Ads "Book appointment" conversion: fire only after the booking is saved
+      if (typeof window !== 'undefined') {
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({
+          event: 'book_appointment',
+          value: appointmentPayload.serviceFee || 0,
+          currency: 'USD',
+        });
+      }
+      alert(`🎉 Appointment submitted successfully for ${appointmentPayload.customerName}!`);
       setIsModalOpen(false);
     } catch (error) {
       alert("Failed to sync appointment with backend. Please retry.");
@@ -53,7 +62,7 @@ export default function App() {
       <header>
         <Navbar onBookNowClick={() => handleOpenBooking(null)} />
       </header>
-      
+
       <main>
         {/* 1. 全清透、高易读环境大图首屏 */}
         <Hero onBookNowClick={() => handleOpenBooking(null)} />
@@ -64,13 +73,13 @@ export default function App() {
         />
         {/* 3. 常规业务主菜单区 */}
         <Services onBookNowClick={handleOpenBooking} />
-        
+
         <Reviews />
 
         {/* 4. FAQ 问答区（含 FAQPage 结构化数据，服务 SEO/GEO） */}
         <Faq />
       </main>
-      
+
       <Footer />
 
       {/* 手机端进站预约弹窗：每天只弹一次，电脑端不显示；促销位预留在组件内部 */}
