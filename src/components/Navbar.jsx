@@ -18,6 +18,7 @@ export default function Navbar({ onBookNowClick }) {
             <a href="#services" className="hover:text-spa-gold transition-colors duration-300">Services</a>
             <a href="#reviews" className="hover:text-spa-gold transition-colors duration-300">Reviews</a>
             <a href="#faq" className="hover:text-spa-gold transition-colors duration-300">FAQ</a>
+            <a href="#gift-cards" className="hover:text-spa-gold transition-colors duration-300">Gift Cards</a>
             <a href="#contact" className="hover:text-spa-gold transition-colors duration-300">Hours & Location</a>
           </div>
 

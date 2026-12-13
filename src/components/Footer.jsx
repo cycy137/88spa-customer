@@ -34,6 +34,9 @@ export default function Footer() {
                   (425) 867-1867
                 </a>
                 <p className="text-xs text-spa-textMuted/40 mt-1">We Accept Walk-Ins</p>
+                <a href="#gift-cards" className="font-light text-spa-textMuted/80 hover:text-spa-gold block transition-colors mt-3">
+                  Gift Cards
+                </a>
               </div>
             </div>
           </div>
