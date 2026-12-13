@@ -4,6 +4,7 @@ import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import SpecialPromo from './components/SpecialPromo'; 
 import Services from './components/Services';
+import GiftCards from './components/GiftCards';
 import Reviews from './components/Reviews';
 import Faq from './components/Faq';
 import Footer from './components/Footer';
@@ -73,6 +74,9 @@ export default function App() {
         />
         {/* 3. 常规业务主菜单区 */}
         <Services onBookNowClick={handleOpenBooking} />
+
+        {/* Gift Cards：按钮链到 Clover 数字礼品卡购买页 */}
+        <GiftCards />
 
         <Reviews />
 
