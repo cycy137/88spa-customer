@@ -37,6 +37,13 @@ export default function Footer() {
                 <a href="#gift-cards" className="font-light text-spa-textMuted/80 hover:text-spa-gold block transition-colors mt-3">
                   Gift Cards
                 </a>
+                {/* SEO: dedicated service pages */}
+                <div className="mt-4 space-y-1">
+                  <a href="/body-massage-redmond/" className="font-light text-spa-textMuted/80 hover:text-spa-gold block transition-colors">Body Massage in Redmond</a>
+                  <a href="/head-spa-redmond/" className="font-light text-spa-textMuted/80 hover:text-spa-gold block transition-colors">Head Spa in Redmond</a>
+                  <a href="/foot-massage-redmond/" className="font-light text-spa-textMuted/80 hover:text-spa-gold block transition-colors">Foot Massage in Redmond</a>
+                  <a href="/facial-redmond/" className="font-light text-spa-textMuted/80 hover:text-spa-gold block transition-colors">Facials in Redmond</a>
+                </div>
               </div>
             </div>
           </div>
